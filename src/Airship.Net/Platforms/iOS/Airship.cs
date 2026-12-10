@@ -144,7 +144,8 @@ namespace AirshipDotNet
 
         public override void DismissMessageCenter()
         {
-            handler?.Invoke(null);
+            // Dismiss has no OnDisplayMessageCenter equivalent. Invoking the display
+            // handler here would look like a request to show the full list.
         }
     }
 
